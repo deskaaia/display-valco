@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VAL Coffee – Less Noise, Better Coffee</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&family=Cormorant+Garamond:ital,wght@1,300;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--pastel-brown:#D7C0AE;
+--beige:#F3EFE0;
+--broken-white:#FCFAFA;
+--dark-brown:#2C241E;
+--accent:#967E76;
+--gold:#D4AF37;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:var(--broken-white);
+color:var(--dark-brown);
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;}
+.italic-serif{font-family:'Cormorant Garamond',serif;font-style:italic;}
+
+.reveal-on-scroll{
+opacity:0;
+transform:translateY(30px);
+transition:all .8s cubic-bezier(.22,1,.36,1);
+}
+.reveal-on-scroll.active{
+opacity:1;
+transform:none;
+}
+
+/* HERO FIX */
+.hero-section{
+min-height:100vh;
+background-color:#2C241E;
+background-image:
+linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=2070&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+}
+
+.menu-card{background:#fff;transition:.4s;}
+.menu-card:hover{box-shadow:0 20px 40px rgba(0,0,0,.08);}
+.img-zoom{transition:1s;}
+.menu-card:hover .img-zoom{transform:scale(1.08);}
+
+.nav-glass{
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(10px);
+}
+
+.rating-star{color:var(--gold);}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav id="mainNav" class="fixed w-full z-50 py-6 transition-all duration-500">
+<div class="max-w-7xl mx-auto px-8 flex justify-between items-center">
+<div class="flex items-center space-x-2">
+<span class="text-3xl serif">VAL</span>
+<span class="hidden md:block text-[10px] tracking-widest uppercase opacity-60">Fine Coffee & Bakery</span>
+</div>
+<a href="https://wa.me/6282338916539" target="_blank"
+class="text-xs uppercase tracking-widest border px-6 py-2 hover:bg-black hover:text-white transition">
+Reservasi
+</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section flex items-center justify-center text-white text-center px-6">
+<div class="space-y-6">
+<p class="text-xs tracking-[0.5em] reveal-on-scroll">EST. 2024</p>
+<h1 class="text-7xl md:text-[9rem] serif reveal-on-scroll">VAL <span class="italic-serif">Coffee</span></h1>
+<p class="italic-serif max-w-xl mx-auto reveal-on-scroll">
+Menemukan ketenangan dalam setiap tegukan kopi pilihan.
+</p>
+</div>
+</section>
+
+<!-- QUOTE -->
+<section class="py-32 bg-white text-center">
+<div class="max-w-3xl mx-auto px-6 reveal-on-scroll">
+<h2 class="text-3xl md:text-5xl serif font-light leading-snug">
+Kami percaya kopi terbaik lahir dari <span class="italic-serif text-accent">keheningan</span> dan ketelitian.
+</h2>
+</div>
+</section>
+
+<!-- SIGNATURE -->
+<section id="signature" class="py-24 bg-zinc-50">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-5xl serif mb-16 text-center reveal-on-scroll">
+Signature <span class="italic-serif">Collection</span>
+</h2>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<div class="menu-card reveal-on-scroll">
+<img src="https://i.pinimg.com/736x/04/e6/99/04e69967a9b9ed51c9f37a4816b948cd.jpg"
+class="img-zoom w-full h-[420px] object-cover">
+<div class="p-6">
+<h3 class="text-xl serif">Sea Salt Caramel</h3>
+<p class="text-sm opacity-60">Manis gurih dengan foam lembut</p>
+</div>
+</div>
+
+<div class="menu-card reveal-on-scroll">
+<img src="https://i.pinimg.com/1200x/ce/33/70/ce33708091e14eb66731a28a684016ad.jpg"
+class="img-zoom w-full h-[420px] object-cover">
+<div class="p-6">
+<h3 class="text-xl serif">Rose Matcha</h3>
+<p class="text-sm opacity-60">Matcha grade A & rose extract</p>
+</div>
+</div>
+
+<div class="menu-card reveal-on-scroll">
+<img src="https://i.pinimg.com/1200x/da/29/13/da29136fb8d074f9c24b3730b9714bc1.jpg"
+class="img-zoom w-full h-[420px] object-cover">
+<div class="p-6">
+<h3 class="text-xl serif">Still Chocolate</h3>
+<p class="text-sm opacity-60">Dark cocoa premium</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- DESSERT -->
+<section id="dessert" class="py-32 bg-white">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-5xl serif text-center mb-20 reveal-on-scroll">
+The <span class="italic-serif">Pâtisserie</span>
+</h2>
+
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="reveal-on-scroll text-center">
+<img src="https://i.pinimg.com/1200x/bd/4d/f1/bd4df14ed81d5e056c34fb310292c715.jpg"
+class="w-full h-48 object-cover mb-4">
+<h3 class="serif">Pistachio Croissant</h3>
+</div>
+
+<div class="reveal-on-scroll text-center">
+<img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=600&auto=format&fit=crop"
+class="w-full h-48 object-cover mb-4">
+<h3 class="serif">VAL Tiramisu</h3>
+</div>
+
+<div class="reveal-on-scroll text-center">
+<img src="https://i.pinimg.com/1200x/39/8a/47/398a472bfb91de46b5b3aaca799b1524.jpg"
+class="w-full h-48 object-cover mb-4">
+<h3 class="serif">Lemon Cheese</h3>
+</div>
+
+<div class="reveal-on-scroll text-center">
+<img src="https://i.pinimg.com/1200x/5c/a6/90/5ca690cd636cec33182e2ecadc955792.jpg"
+class="w-full h-48 object-cover mb-4">
+<h3 class="serif">Lava Cake</h3>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="py-32 bg-zinc-50">
+<div class="max-w-6xl mx-auto px-8">
+<h2 class="text-4xl serif text-center mb-20 reveal-on-scroll">
+Stories From <span class="italic-serif">The Bar</span>
+</h2>
+
+<div class="grid md:grid-cols-3 gap-16">
+<div class="reveal-on-scroll">
+<div class="rating-star mb-2">★★★★★</div>
+<p class="italic-serif">“Tempat terbaik untuk menemukan ketenangan.”</p>
+</div>
+
+<div class="reveal-on-scroll">
+<div class="rating-star mb-2">★★★★★</div>
+<p class="italic-serif">“Estetika minimalis & rasa kopi luar biasa.”</p>
+</div>
+
+<div class="reveal-on-scroll">
+<div class="rating-star mb-2">★★★★★</div>
+<p class="italic-serif">“Sea Salt Caramel-nya juara.”</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-20 bg-white text-center">
+<h3 class="text-4xl serif mb-4">VAL Coffee</h3>
+<p class="text-xs tracking-widest uppercase opacity-40">Less Noise, Better Coffee</p>
+</footer>
+
+<!-- SAFE SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+
+if("IntersectionObserver"in window){
+const items=document.querySelectorAll(".reveal-on-scroll");
+const io=new IntersectionObserver(e=>{
+e.forEach(i=>i.isIntersecting&&i.target.classList.add("active"));
+},{threshold:.1});
+items.forEach(i=>io.observe(i));
+}
+
+const nav=document.getElementById("mainNav");
+if(nav){
+window.addEventListener("scroll",()=>{
+nav.classList.toggle("nav-glass",window.scrollY>100);
+});
+}
+
+});
+</script>
+
+</body>
+</html>
